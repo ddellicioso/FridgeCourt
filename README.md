@@ -79,13 +79,6 @@ alongside the demo one; they share the exact same public API.
 `firestore.rules` has the security rules to deploy alongside this
 (member-only read/write, one vote per person).
 
-## Next coding steps (Should/Could have, in order)
-
-1. Add evidence **photo** upload (Firebase Storage) on the report
-   screen, alongside the existing text evidence note.
-2. Add Detective Pings as a richer in-app badge/reminder (the
-   notification bell already does a basic version of this).
-3. Shareable verdict card / image export (Must-Have #7, deferred).
 
 ## Notes
 
